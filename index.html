@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mani is a systems engineer working across embedded intelligence, physical computing, controls, computer vision, and applied machine learning."
+    />
+    <title>Mani - True engineer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="wordmark" href="#top" aria-label="Mani home">MANI<span>.</span></a>
+        <nav aria-label="Primary navigation">
+          <a href="#work">Projects</a>
+          <a href="https://github.com/builtbyMani" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="linkedin-link" href="https://www.linkedin.com/in/manikanta-srigade-072011333/" target="_blank" rel="noreferrer">
+          LinkedIn <span aria-hidden="true">↗</span>
+        </a>
+      </header>
+
+      <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy reveal">
+            <p class="kicker">SYSTEMS ENGINEERING</p>
+            <h1 id="hero-title">Software engineer?<br />Electrical engineer?<br /><span>A true engineer.</span></h1>
+            <p class="hero-intro">I build sensing, control, vision, and AI systems that cross the line between software and hardware.</p>
+            <a class="button button-primary" href="#work">Selected projects <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-aside reveal">The work is the portfolio.</p>
+        </section>
+
+        <section class="project-index reveal" aria-label="Project disciplines">
+          <span>PHYSICAL COMPUTING</span>
+          <span>BIO-HARDWARE</span>
+          <span>EMBEDDED CONTROL</span>
+          <span>APPLIED ML</span>
+        </section>
+
+        <section class="work-section" id="work" aria-labelledby="work-title">
+          <div class="section-heading reveal">
+            <p class="kicker">SELECTED BUILDS</p>
+            <h2 id="work-title">Built from the signal out.</h2>
+          </div>
+
+          <div class="project-list">
+            <article class="project project-featured reveal">
+              <div class="project-meta"><span>01</span><span>PHYSICAL COMPUTING</span></div>
+              <div class="project-body">
+                <div>
+                  <h3>HOTARU 2.0</h3>
+                  <p class="project-lead">An animated desk companion that sees, hears, and articulates.</p>
+                </div>
+                <div class="project-detail">
+                  <p>A 4-DOF robotic desk lamp driven by an ESP32-S3 with I2S voice input, a WS2812 ring eye, and four MG996R servo joints on a turntable base. Expressive kinematics and custom chassis are generated through a pure-Python parametric CAD kernel that exports watertight triangle meshes straight to 3D print plates without heavyweight CAD suites.</p>
+                  <p>Every mechanical fastener is 3D printed with zero heat-set inserts or bearings, bridging generative algorithmic geometry directly into physical actuation.</p>
+                  <div class="signal-path" aria-label="HOTARU 2.0 signal path"><span>I2S PERCEPTION</span><b>→</b><span>ESP32-S3 KINEMATICS</span><b>→</b><span>4× MG996R JOINTS</span><b>→</b><span>EXPRESSIVE MOTION</span></div>
+                  <a class="project-link" href="https://github.com/builtbyMani/hotaru" target="_blank" rel="noreferrer">Open repository <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project project-featured reveal">
+              <div class="project-meta"><span>02</span><span>BIO-HARDWARE & EMBEDDED</span></div>
+              <div class="project-body">
+                <div>
+                  <h3>CELL-4B</h3>
+                  <p class="project-lead">An airgapped hardware security module with biological proof-of-life gating.</p>
+                </div>
+                <div class="project-detail">
+                  <p>A Raspberry Pi 4B physical enclosure and biometric optical instrument. Signs transactions only upon verifying authentic human vitality across six independent optical gates, combining reflectance spectrometry (415 nm haem Soret band absorption and cellular scatter) with laser speckle decorrelation to detect live, clotting blood alongside an arterial pulse sensor.</p>
+                  <p>Designed with custom parametric Python CAD with zero network interfaces—operating strictly across an optical QR airgap.</p>
+                  <div class="signal-path" aria-label="CELL-4B signal path"><span>SPECTROMETRY + LASER SPECKLE</span><b>→</b><span>PROOF-OF-LIFE GATING</span><b>→</b><span>AIRGAPPED RPI-4B</span><b>→</b><span>TRANSACTION SIGNING</span></div>
+                  <a class="project-link" href="https://github.com/builtbyMani/cell-4b" target="_blank" rel="noreferrer">Open repository <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project project-featured reveal">
+              <div class="project-meta"><span>03</span><span>EMBEDDED CONTROL</span></div>
+              <div class="project-body">
+                <div>
+                  <h3>MotorDriver II</h3>
+                  <p class="project-lead">Hand gesture speed control for a 3-phase induction motor.</p>
+                </div>
+                <div class="project-detail">
+                  <p>A webcam counts raised fingers, then MediaPipe landmarks and a rolling majority-vote smoother turn the gesture into a stable speed command. The command travels by serial to an ESP32, whose DAC produces the analog speed reference for the motor drive.</p>
+                  <p>The important part is not the gesture. It is making the control path dependable: rotation-tolerant hand detection, debounce, a stale-command heartbeat, and a forced-zero safety default when the hand leaves frame.</p>
+                  <div class="signal-path" aria-label="MotorDriver II signal path"><span>CAMERA</span><b>→</b><span>HAND LANDMARKS</span><b>→</b><span>ESP32 DAC</span><b>→</b><span>3-PHASE MOTOR DRIVE</span></div>
+                  <a class="project-link" href="https://github.com/builtbyMani/Motordriver-II" target="_blank" rel="noreferrer">Open repository <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project reveal">
+              <div class="project-meta"><span>04</span><span>ENGINEERING TOOLS</span></div>
+              <div class="project-body">
+                <div>
+                  <h3>Schemdraw Skills</h3>
+                  <p class="project-lead">Skills that make models draw circuits properly.</p>
+                </div>
+                <div class="project-detail">
+                  <p>A collection of agent skills for Schemdraw that gives coding models the practical knowledge needed to generate accurate electrical circuits, logic diagrams, DSP systems, timing diagrams, and hardware flowcharts.</p>
+                  <p>It covers component choice, exact placement, anchoring, labels, routing, custom elements, and tested circuit recipes. The objective is simple: circuit output should be electrically legible, not just visually plausible.</p>
+                  <div class="signal-path" aria-label="Schemdraw Skills capabilities"><span>COMPONENTS</span><b>→</b><span>PLACEMENT</span><b>→</b><span>ROUTING</span><b>→</b><span>VALID SCHEMATICS</span></div>
+                  <a class="project-link" href="https://github.com/builtbyMani/schemDraw-skills" target="_blank" rel="noreferrer">Open repository <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project reveal">
+              <div class="project-meta"><span>05</span><span>APPLIED ML</span></div>
+              <div class="project-body">
+                <div>
+                  <h3>State of Charge</h3>
+                  <p class="project-lead">Battery estimation that combines a physical model with a learned correction.</p>
+                </div>
+                <div class="project-detail">
+                  <p>A full-stack battery State of Charge dashboard built around an Extended Kalman Filter. A LightGBM residual layer can learn what the fixed physical model misses, then correct the final state estimate without hiding the EKF-only fallback.</p>
+                  <div class="signal-path" aria-label="State of Charge estimation path"><span>CURRENT & VOLTAGE</span><b>→</b><span>EXTENDED KALMAN FILTER</span><b>→</b><span>LIGHTGBM RESIDUAL</span><b>→</b><span>SOC ESTIMATE</span></div>
+                  <a class="project-link" href="https://github.com/builtbyMani/SoC-estimation-using-EKF-and-ML" target="_blank" rel="noreferrer">Open repository <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project reveal">
+              <div class="project-meta"><span>06</span><span>FLIGHT CONTROL</span></div>
+              <div class="project-body">
+                <div>
+                  <h3>DIY Flight Controller</h3>
+                  <p class="project-lead">A quadcopter controller built from the control loop up.</p>
+                </div>
+                <div class="project-detail">
+                  <p>An ESP32 flight controller with MPU6050 sensor fusion, dual-loop PID stabilisation, receiver handling, motor mixing, arming logic, angle limits, and throttle cut-off. The design stays close to the aircraft rather than leaning on a prebuilt flight stack.</p>
+                  <div class="signal-path" aria-label="Flight controller signal path"><span>MPU6050 IMU</span><b>→</b><span>DUAL-LOOP PID</span><b>→</b><span>MOTOR MIXING</span><b>→</b><span>PWM ESC DRIVE</span></div>
+                  <a class="project-link" href="https://github.com/builtbyMani/DIY-FlightController" target="_blank" rel="noreferrer">Open repository <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project reveal">
+              <div class="project-meta"><span>07</span><span>COMPUTER VISION</span></div>
+              <div class="project-body">
+                <div>
+                  <h3>Gesture Motor Control</h3>
+                  <p class="project-lead">Vision becomes a motor command in real time.</p>
+                </div>
+                <div class="project-detail">
+                  <p>An OpenCV and MediaPipe system that detects hand gestures and sends direction commands over Wi-Fi to an ESP32 or STM32 motor controller. It joins real-time perception with the physical response it controls.</p>
+                  <a class="project-link" href="https://github.com/builtbyMani/MotorDriver-using-OpenCV" target="_blank" rel="noreferrer">Open repository <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project reveal">
+              <div class="project-meta"><span>08</span><span>DECENTRALISED SYSTEMS</span></div>
+              <div class="project-body">
+                <div>
+                  <h3>AlgoDevs</h3>
+                  <p class="project-lead">A transparent task bounty board with settlement built in.</p>
+                </div>
+                <div class="project-detail">
+                  <p>A decentralised marketplace for task bounties, contributor proof, review, and automated payout through Algorand smart contracts. It explores a different kind of system problem: moving trust and payment rules into a transparent workflow.</p>
+                  <a class="project-link" href="https://github.com/builtbyMani/AlgoDevs" target="_blank" rel="noreferrer">Open repository <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="contact-section" id="contact" aria-labelledby="contact-title">
+          <div class="contact-copy reveal">
+            <p class="kicker">OPEN TO THE NEXT HARD PROBLEM</p>
+            <h2 id="contact-title">If it has to work in the real world, I am interested.</h2>
+          </div>
+          <div class="contact-actions reveal">
+            <a class="button button-primary" href="https://github.com/builtbyMani" target="_blank" rel="noreferrer">See GitHub <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="https://www.linkedin.com/in/manikanta-srigade-072011333/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <a class="wordmark" href="#top" aria-label="Back to top">MANI<span>.</span></a>
+        <p>Embedded intelligence, physical computing, and control.</p>
+        <p>© <span id="year"></span> Mani</p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
