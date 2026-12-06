@@ -97,8 +97,40 @@
               </div>
             </article>
 
+<article class="project project-featured reveal">
+              <div class="project-meta"><span>04</span><span>PHARMACOVIGILANCE</span></div>
+              <div class="project-body">
+                <div>
+                  <h3>LADIP</h3>
+                  <p class="project-lead">Catches the multi-drug interactions that pairwise checkers miss.</p>
+                </div>
+                <div class="project-detail">
+                  <p>A longitudinal adverse drug interaction predictor built on real FDA FAERS data — 20.7 million reports. Existing checkers test drug pairs; LADIP scores the whole regimen, using disproportionality statistics (PRR and chi-square under Evans criteria) to surface additive risk stacks across three or more drugs that pairwise alerts never fire on.</p>
+                  <p>Validated against known interactions at 85.7% sensitivity and 92.3% precision on a 16-pair reference set — misses documented, not hidden. Next.js clinician portal, Expo patient app, FastAPI backend. Shortlisted for two hackathon finals.</p>
+                  <div class="signal-path" aria-label="LADIP signal path"><span>FAERS REPORTS</span><b>→</b><span>DISPROPORTIONALITY SCORING</span><b>→</b><span>REGIMEN RISK</span><b>→</b><span>CLINICIAN PORTAL</span></div>
+                  <a class="project-link" href="https://github.com/builtbyMani/ladip" target="_blank" rel="noreferrer">Open repository <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
+<article class="project reveal">
+              <div class="project-meta"><span>05</span><span>AGENTIC SYSTEMS</span></div>
+              <div class="project-body">
+                <div>
+                  <h3>Agentic Parking</h3>
+                  <p class="project-lead">Parking prices negotiated by agents, not fixed by the lot.</p>
+                </div>
+                <div class="project-detail">
+                  <p>A multi-agent parking marketplace. A driver agent negotiates concurrently with several garage agents across three bidding rounds, working from private constraints — budget cap, walking-distance penalty, prepay intent — while garage agents price from live occupancy and proximity. A hard anti-hallucination barrier clamps every model bid to integer-paise floors and budgets, so the agents can negotiate but never invent money.</p>
+                  <p>Settlement is PayPal v2 sandbox, cryptographically verified: no gate pass exists until capture is confirmed, and unapproved orders are rejected with HTTP 402. A judge-style audit caught the original mock approving any order ID it was handed; the hardened flow shipped with 21 of 21 tests passing. The ESP32 gate runs as a digital twin, so the full negotiate-pay-enter loop demos end to end without physical hardware.</p>
+                  <div class="signal-path" aria-label="Agentic Parking signal path"><span>DRIVER AGENT</span><b>→</b><span>MULTI-GARAGE BIDDING</span><b>→</b><span>VERIFIED PAYPAL CAPTURE</span><b>→</b><span>HMAC GATE PASS</span></div>
+                  <a class="project-link" href="https://github.com/builtbyMani/agentic-parking" target="_blank" rel="noreferrer">Open repository <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
             <article class="project reveal">
-              <div class="project-meta"><span>04</span><span>ENGINEERING TOOLS</span></div>
+              <div class="project-meta"><span>06</span><span>ENGINEERING TOOLS</span></div>
               <div class="project-body">
                 <div>
                   <h3>Schemdraw Skills</h3>
@@ -114,7 +146,7 @@
             </article>
 
             <article class="project reveal">
-              <div class="project-meta"><span>05</span><span>APPLIED ML</span></div>
+              <div class="project-meta"><span>07</span><span>APPLIED ML</span></div>
               <div class="project-body">
                 <div>
                   <h3>State of Charge</h3>
@@ -129,7 +161,7 @@
             </article>
 
             <article class="project reveal">
-              <div class="project-meta"><span>06</span><span>FLIGHT CONTROL</span></div>
+              <div class="project-meta"><span>08</span><span>FLIGHT CONTROL</span></div>
               <div class="project-body">
                 <div>
                   <h3>DIY Flight Controller</h3>
@@ -143,8 +175,24 @@
               </div>
             </article>
 
+<article class="project reveal">
+              <div class="project-meta"><span>09</span><span>FLIGHT SYSTEMS</span></div>
+              <div class="project-body">
+                <div>
+                  <h3>Clone HMC5883L Patch</h3>
+                  <p class="project-lead">Makes a clone compass chip that ArduPilot refuses to detect actually work.</p>
+                </div>
+                <div class="project-detail">
+                  <p>Cheap NEO-M8N pucks ship with a clone HMC5883L (die marking HP 5883 6406) that passes every basic test — I2C scan, a genuine-looking H43 identity, 50/50 clean reads — yet ArduPilot reports COMPASS_DEV_ID = 0 and refuses to arm. Traced to register level: the clone NACKs the exact self-test and single-measurement writes the stock AP_Compass_HMC5843 driver issues at 400 kHz.</p>
+                  <p>The patch reworks the driver for ArduCopter 4.7.3 on the Holybro Kakute H7: it skips the self-test calibration the clone cannot perform, runs Continuous Mode with settling delays, and polls at 20 Hz. Mission Planner now detects the compass — DevID 466433. Ships with a prebuilt hex and the full diagnosis so anyone with the same puck can reproduce the fix.</p>
+                  <div class="signal-path" aria-label="Clone HMC5883L Patch signal path"><span>I2C REGISTER TRACES</span><b>→</b><span>ROOT-CAUSE DIAGNOSIS</span><b>→</b><span>DRIVER PATCH</span><b>→</b><span>COMPASS DETECTED</span></div>
+                  <a class="project-link" href="https://github.com/builtbyMani/clone-HMC5883L-patch" target="_blank" rel="noreferrer">Open repository <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+            </article>
+
             <article class="project reveal">
-              <div class="project-meta"><span>07</span><span>COMPUTER VISION</span></div>
+              <div class="project-meta"><span>10</span><span>COMPUTER VISION</span></div>
               <div class="project-body">
                 <div>
                   <h3>Gesture Motor Control</h3>
@@ -158,7 +206,7 @@
             </article>
 
             <article class="project reveal">
-              <div class="project-meta"><span>08</span><span>DECENTRALISED SYSTEMS</span></div>
+              <div class="project-meta"><span>11</span><span>DECENTRALISED SYSTEMS</span></div>
               <div class="project-body">
                 <div>
                   <h3>AlgoDevs</h3>
